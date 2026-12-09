@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Caveat:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Patrick+Hand&display=swap');
+
+:root { color: #2a2a2a; background: #f5f0e8; font-family: 'Architects Daughter', cursive; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body, #app { min-width: 320px; min-height: 100%; margin: 0; overflow: hidden; }
+button { font: inherit; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #ccc; border-radius: 3px; }
